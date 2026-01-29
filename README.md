@@ -5,7 +5,6 @@ A real-time Android chat application built with Kotlin and Firebase, featuring u
 ![Android](https://img.shields.io/badge/Platform-Android-green.svg)
 ![Kotlin](https://img.shields.io/badge/Language-Kotlin-blue.svg)
 ![Firebase](https://img.shields.io/badge/Backend-Firebase-orange.svg)
-![License](https://img.shields.io/badge/License-MIT-yellow.svg)
 
 ## 📱 Screenshots
 
@@ -152,35 +151,3 @@ messages (collection)
 ## 📚 Documentation
 
 For detailed setup instructions, see [FIREBASE_SETUP.md](FIREBASE_SETUP.md)
-
-## 🤝 Contributing
-
-Contributions are welcome! Please feel free to submit a Pull Request.
-
-1. Fork the project
-2. Create your feature branch (`git checkout -b feature/AmazingFeature`)
-3. Commit your changes (`git commit -m 'Add some AmazingFeature'`)
-4. Push to the branch (`git push origin feature/AmazingFeature`)
-5. Open a Pull Request
-
-## 📄 License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
-
-## 👨‍💻 Author
-
-Your Name - [@yourhandle](https://twitter.com/yourhandle)
-
-## 🙏 Acknowledgments
-
-- Firebase for backend infrastructure
-- Material Design for UI components
-- Android community for inspiration
-
-## 📞 Support
-
-If you have any questions or need help, please open an issue or contact [your.email@example.com](mailto:your.email@example.com)
-
----
-
-⭐ Star this repo if you find it helpful!
